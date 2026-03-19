@@ -1,0 +1,21 @@
+product,base_price,demand,stock,sales
+Mobile,15000,80,20,60
+Laptop,60000,90,15,75
+Shoes,2000,30,100,10
+Headphones,3000,40,60,25
+Watch,5000,70,30,50
+Smart TV,45000,85,10,65
+Bluetooth Speaker,4000,55,45,35
+Tablet,25000,65,40,48
+Gaming Mouse,1800,50,70,30
+Keyboard,2200,45,80,28
+Power Bank,1500,60,90,42
+Camera,55000,75,12,58
+Printer,12000,35,25,18
+Air Conditioner,42000,88,8,70
+Refrigerator,38000,82,10,66
+Washing Machine,32000,78,14,62
+Mixer Grinder,3500,40,85,27
+Microwave Oven,18000,68,22,46
+Iron Box,1200,33,95,15
+Router,2500,58,55,38
